@@ -37,6 +37,7 @@ artwork. Screens are real emulator captures, not mockups.
 | Selfwise | Journal, today: sleep block, morning routine, work, entries done and planned | Activities: levels, XP bars, streak multipliers | Analytics: XP over time per activity, today's levels |
 | Sagax | Home: volume trend, exercises e1RM, running fitness, muscle load, workout cards with PR badges | Exercise screen of a live workout: sets with RIR, last time, rest timer | Plan: 5/3/1 cycle, training maxes, day cards |
 | Sapor | Diary, yesterday: kcal and macros against targets, weight row, the meals | Nutrients: every macro, mineral and vitamin of the day against the reference intake | Weight: 7-day average, 1M chart, weekly groups |
+| Novit (added 2026-12-17) | Home: the next lesson of the gardening topic, and a second enrolled topic | A lesson: a table and source marks | Quiz: question 2 of 5 with one answer picked |
 
 ## How the screens were made
 
@@ -52,6 +53,12 @@ artwork. Screens are real emulator captures, not mockups.
   on each app's `main`, Metro pointed at the local backend with `EXPO_PUBLIC_API_URL`.
 - Captures scaled to 540 px wide, the gesture bar cropped, saved as WebP under `assets/screens/`
   as `<app>-<screen>.webp` (9 files, 240 KB together).
+
+Novit's section was added on 2026-12-17 as a fourth band, mirrored like Sagax's, with one Get
+button (Android only) and a line saying it needs an account. Its screens were made the same way:
+a local backend with the lessons of `novit` sent to it by `tools/publish/publish.mjs send`, an
+account on that backend, two quizzes answered so that Home shows progress. The hero keeps three
+phones.
 
 ## Deliberately left out
 

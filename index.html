@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Selfwise, Sagax and Sapor: a journal and planner, a training log and a food diary for iPhone and Android, with a connector for Claude and ChatGPT.">
+<meta name="description" content="Selfwise, Sagax, Sapor and Novit: a journal and planner, a training log, a food diary and short lessons with a quiz, with a connector for Claude and ChatGPT.">
 <title>Selfwise Labs</title>
 <link rel="icon" href="assets/selfwise.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -155,6 +155,7 @@ details .mono{margin-top:10px}
         <img src="assets/selfwise.svg" alt="">
         <img src="assets/sagax.svg" alt="">
         <img src="assets/sapor.svg" alt="">
+        <img src="assets/novit.svg" alt="">
       </span>
       Selfwise Labs
     </a>
@@ -168,15 +169,15 @@ details .mono{margin-top:10px}
 
   <section id="top" class="hero">
     <div class="copy">
-      <span class="eyebrow">Three apps &middot; iPhone and Android &middot; in beta</span>
+      <span class="eyebrow">Four apps &middot; in beta</span>
       <h1>Keep the days, the training and the meals. Then ask about them.</h1>
-      <p class="muted">A journal and planner, a training log, and a food diary. Each keeps its data on your phone and works without an account. With an account, your phones stay in sync and Claude or ChatGPT can read and write your data. It stays yours: export it or delete the account from the app at any time.</p>
+      <p class="muted">A journal and planner, a training log, and a food diary. Each keeps its data on your phone and works without an account. With an account, your phones stay in sync and Claude or ChatGPT can read and write your data. It stays yours: export it or delete the account from the app at any time. A fourth app, Novit, teaches in short lessons with a quiz.</p>
       <div class="actions">
         <a class="btn btn-ink" href="#apps">Get the apps</a>
         <a class="btn" href="#assistants">Connect an assistant</a>
       </div>
     </div>
-    <div class="hero-phones" aria-label="One screen of each app">
+    <div class="hero-phones" aria-label="One screen of Selfwise, Sagax and Sapor">
       <span class="tag" style="left:14px"><img src="assets/selfwise.svg" alt="">Selfwise</span>
       <span class="tag" style="left:50%;transform:translateX(-50%)"><img src="assets/sagax.svg" alt="">Sagax</span>
       <span class="tag" style="right:14px"><img src="assets/sapor.svg" alt="">Sapor</span>
@@ -189,8 +190,8 @@ details .mono{margin-top:10px}
   <section id="apps" class="section">
     <div class="section-head">
       <span class="eyebrow">The apps</span>
-      <h2>One for each part of the day</h2>
-      <p class="muted">Real screens, demo data. Each app is free, works offline and has no feed, no ads and no subscription.</p>
+      <h2>One for each part of the day, and one for learning</h2>
+      <p class="muted">Real screens, demo data. Each app is free and has no feed, no ads and no subscription.</p>
     </div>
     <div class="apps">
 
@@ -268,15 +269,40 @@ details .mono{margin-top:10px}
           <figure class="shot"><div class="phone"><img src="assets/screens/sapor-weight.webp" alt="Weight chart with the 7-day average" width="540" height="928" loading="lazy"></div><figcaption>Weight, with the 7-day average that smooths the daily noise</figcaption></figure>
         </div>
       </article>
+
+      <article class="card app flip" id="novit">
+        <div class="text">
+          <span class="tile"><img src="assets/novit.svg" alt="Novit's fox"></span>
+          <div>
+            <h3>Novit</h3>
+            <p class="tagline" style="color:#9c3d0e">Short lessons, then a quiz</p>
+          </div>
+          <p class="what muted">A lesson is a short read on the phone and ends with five multiple-choice questions, which the app marks. Enroll in a topic and Home shows the next lesson. Topics so far: Azure identity and access, neural networks, and growing herbs and tomatoes in pots.</p>
+          <ul class="muted">
+            <li>A topic is a path of lessons, read in order</li>
+            <li>Five questions per attempt from a pool of ten, and a level per lesson</li>
+            <li>Sources marked in the text, and a reference list at the end</li>
+          </ul>
+          <div class="get">
+            <a class="btn btn-ink" href="https://github.com/selfwise-labs/releases/releases/download/novit-latest/novit.apk">Android &middot; APK</a>
+          </div>
+          <p class="muted" style="font-size:13px;line-height:1.5">Android only for now. Novit needs an account, because the lessons come from the server.</p>
+        </div>
+        <div class="screens">
+          <figure class="shot"><div class="phone"><img src="assets/screens/novit-home.webp" alt="Home: the next lesson of the topic in progress" width="540" height="928" loading="lazy"></div><figcaption>Home: the next lesson, and the other topics you enrolled in</figcaption></figure>
+          <figure class="shot"><div class="phone"><img src="assets/screens/novit-lesson.webp" alt="A lesson with a table and source marks" width="540" height="928" loading="lazy"></div><figcaption>A lesson: short sections, and a dot wherever a fact has a source</figcaption></figure>
+          <figure class="shot"><div class="phone"><img src="assets/screens/novit-quiz.webp" alt="A multiple-choice question of a lesson's quiz" width="540" height="928" loading="lazy"></div><figcaption>The quiz: five questions, checked after the last one</figcaption></figure>
+        </div>
+      </article>
     </div>
-    <p class="note muted">iPhone: install the TestFlight app first, then open the link. Android: open the APK link on the phone and allow the browser to install apps when asked; a newer APK installs over the old one and keeps your data. Most updates arrive on their own; when one needs a reinstall, the app shows an Update button.</p>
+    <p class="note muted">iPhone: install the TestFlight app first, then open the link. Android: open the APK link on the phone and allow the browser to install apps when asked; a newer APK installs over the old one and keeps your data. Most updates arrive on their own; when one needs a reinstall, the app shows an Update button (Novit has none yet: install the newest APK from this page).</p>
   </section>
 
   <section id="beta" class="cream beta">
     <div class="text">
       <span class="eyebrow">Beta</span>
       <h2>Online features need an invite code</h2>
-      <p class="muted">Everything on the phone works right away, no account. Creating an account asks for an invite code. If you got this page from Cristian, ask him for one.</p>
+      <p class="muted">Selfwise, Sagax and Sapor work right away on the phone, no account. Creating an account asks for an invite code, and Novit needs an account from the start. If you got this page from Cristian, ask him for one.</p>
     </div>
     <div class="card unlocks">
       <span class="eyebrow">What the invite unlocks</span>
@@ -284,6 +310,7 @@ details .mono{margin-top:10px}
         <span><span class="dot" aria-hidden="true"></span>Sync between your phones</span>
         <span><span class="dot" aria-hidden="true"></span>The Claude and ChatGPT connector</span>
         <span><span class="dot" aria-hidden="true"></span>Photo labelling in Sapor</span>
+        <span><span class="dot" aria-hidden="true"></span>The lessons in Novit</span>
       </div>
     </div>
   </section>
@@ -292,13 +319,13 @@ details .mono{margin-top:10px}
     <div class="section-head">
       <span class="eyebrow">Claude &amp; ChatGPT</span>
       <h2>Talk to your data</h2>
-      <p class="muted">One connector gives your assistant the data of all three apps: ask about your training, your week or what you ate, have it write a training program, or label a meal photo. Create an account in the app, add the connector in the assistant you use, and sign in when it asks.</p>
+      <p class="muted">One connector gives your assistant the data of Selfwise, Sagax and Sapor: ask about your training, your week or what you ate, have it write a training program, or label a meal photo. Create an account in the app, add the connector in the assistant you use, and sign in when it asks.</p>
     </div>
 
     <div class="cream steps">
       <div class="step">
         <span class="num">1</span>
-        <p class="muted"><strong style="color:#1f1a16">Create an account</strong> in any of the apps: Account, Create account, with your invite code. The same account works in all three.</p>
+        <p class="muted"><strong style="color:#1f1a16">Create an account</strong> in any of the apps: Account, Create account, with your invite code. The same account works in all of them, Novit included.</p>
       </div>
     </div>
 
@@ -358,6 +385,7 @@ bearer_token_env_var = "SELFWISE_TOKEN"</div>
         <img src="assets/selfwise.svg" alt="">
         <img src="assets/sagax.svg" alt="">
         <img src="assets/sapor.svg" alt="">
+        <img src="assets/novit.svg" alt="">
       </span>
       Selfwise Labs &middot; made by Cristian Toader
     </span>
