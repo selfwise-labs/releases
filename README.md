@@ -1,7 +1,8 @@
 # Selfwise Labs apps
 
-Three personal apps by Cristian Toader. Each one runs on Android and iPhone, keeps its data on
-the phone, and has an optional account that syncs between your phones.
+Four personal apps by Cristian Toader. Selfwise, Sagax and Sapor run on Android and iPhone, keep
+their data on the phone, and have an optional account that syncs between your phones. Novit runs
+on Android and needs an account.
 
 The landing page: https://selfwise-labs.github.io/releases/ (this repository's `index.html`,
 served by GitHub Pages).
@@ -11,6 +12,7 @@ served by GitHub Pages).
 | **Selfwise** | A personal organizer: journal, plan, sleep, activities with levels. | [TestFlight](https://testflight.apple.com/join/hzXY9tcd) | [Download APK](https://github.com/selfwise-labs/releases/releases/download/selfwise-latest/selfwise.apk) |
 | **Sagax** | A strength and endurance training log with periodised plans. | [TestFlight](https://testflight.apple.com/join/EQMKsmwa) | [Download APK](https://github.com/selfwise-labs/releases/releases/download/sagax-latest/sagax.apk) |
 | **Sapor** | A food diary built around photos, with full nutrition data. | [TestFlight](https://testflight.apple.com/join/mnCAbn61) | [Download APK](https://github.com/selfwise-labs/releases/releases/download/sapor-latest/sapor.apk) |
+| **Novit** | Short lessons on the phone, each with a multiple-choice quiz. | Not yet | [Download APK](https://github.com/selfwise-labs/releases/releases/download/novit-latest/novit.apk) |
 
 ## Installing
 
@@ -24,6 +26,7 @@ new APK installs over the old one and keeps your data.
 ## Updates
 
 Most updates arrive on their own: open the app, and the next start runs the new version. When an
-update needs a reinstall, the app shows an Update button that brings you here.
+update needs a reinstall, the app shows an Update button that brings you here. Novit has no
+Update button yet: install the newest APK from this page.
 
 All releases, with version numbers: [Releases](https://github.com/selfwise-labs/releases/releases).
